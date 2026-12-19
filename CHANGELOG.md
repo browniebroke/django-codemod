@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v3.0.1 (2026-12-19)
+
+### Bug fixes
+
+- Update dependency libcst to v1.10.0 ([`033e385`](https://github.com/browniebroke/django-codemod/commit/033e385ddf45e732d8314e610803c80dc2d3b870))
+
 ## v3.0.0 (2026-11-07)
 
 ### Features
